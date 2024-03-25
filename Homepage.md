@@ -16,6 +16,44 @@ Ejemplo grafico
 
 ![Class](https://aprendepython.es/_images/mold.png)
 
+En el proceso de diseño de una clase hay que tener en cuenta – entre otros – el principio de responsabilidad única, 
+intentando que los atributos y los métodos que contenga esa clase estén enfocados a un objetivo único y bien definido.
+
+ Un ejemplo:
+```
+# creamos la clase que puede tener datos dentro () y realizar una función. 
+# En los  nombres de clases normalmente se debe utilizar la convención” CapWords.” (primera letra en mayúscula)
+
+class Invoice : 
+
+	def greeting():
+		return”‘Hi There”
+# creamos un objeto almacenado en la variable
+
+inv_one = Invoice()
+
+print (inv_one)
+```
+Una clase en Python es una estructura de programación que permite definir un conjunto de métodos y atributos que describen un objeto o entidad. 
+Las clases son un concepto fundamental en la programación orientada a objetos, que se utilizan para modelar entidades del mundo real o abstracto en un programa.
+
+La programación orientada a objetos (POO) o en sus siglas inglesas OOP es una manera de programar (paradigma) que permite llevar al código mecanismos usados con entidades de la vida real.
+
+Sus beneficios son los siguientes:
+
+_Encapsulamiento:_
+Permite empaquetar el código dentro de una unidad (objeto) donde se puede determinar el ámbito de actuación.
+
+_Abstracción:_
+Permite generalizar los tipos de objetos a través de las clases y simplificar el programa.
+
+_Herencia:_
+Permite reutilizar código al poder heredar atributos y comportamientos de una clase a otra.
+
+`Polimorfismo:`
+Permite crear múltiples objetos a partir de una misma pieza flexible de código.
+
+
 # ¿Qué método se ejecuta automáticamente cuando se crea una instancia de una clase?
 
 El método se denomina en ingles” _Instantation_”, es decir creación de instancias.
