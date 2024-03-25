@@ -11,9 +11,10 @@ Necesitamos la clase para definir el objeto contenido en esa clase.
 Una clase es un elemento de la programación orientada a objetos que actúa como una plantilla y va a definir las características 
 y comportamientos de un objeto. 
 La clase es como el molde con el que se crean nuevos objetos de ese tipo.
+
 Ejemplo grafico
 
-
+![Class](https://aprendepython.es/_images/mold.png)
 
 # ¿Qué método se ejecuta automáticamente cuando se crea una instancia de una clase?
 
