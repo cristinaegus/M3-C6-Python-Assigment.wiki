@@ -65,7 +65,8 @@ Instanciación de clases
 Para crear un objeto de una determinada clase se utiliza el nombre de la clase seguida de los parámetros necesarios para crear el objeto entre paréntesis.
 clase(parámetros): Crea un objeto de la clase inicializado con los parámetros dados.
 Cuando se crea un objeto de una clase se dice que el objeto es una instancia de la clase.
-**Ejemplo:**
+
+Ejemplo:
 
 ```
 class Saludo:
@@ -80,11 +81,46 @@ s.saludar('Alf')
 Bienvenido Alf
 
 ```
+También podemos construir múltiples instancias de nuestra clase. Esto es el auténtico potencial de la (POO) Programación Orientada a Objetos, al hacer esto puede que queramos fijar distintos valores iniciales para cada objeto. Podemos pasar datos a los constructores para dar a cada objeto un distinto valor inicial:
+
+Ejemplo:
+
+```
+class GrupoAnimal:
+    X = 0
+    Nombre = ' '
+    def __init__(self, nom):
+        self.nombre = nom
+        print(self.nombre, 'construido')
+    def grupo(self):
+        self.X = self.X + 1
+        print(self.nombre, 'recuento grupal', self.X)
+s = GrupoAnimal('Sally')
+j = GrupoAnimal('Jim')
+s.grupo()
+j.grupo()
+s.grupo()
+``` 
+El resultado muestra que cada objeto ( s y j ) contienen sus propias copias independientes de  x  y nom:
+```
+Sally construido
+Jim construido
+Sally recuento grupal 1
+Jim recuento grupal 1
+Sally recuento grupal 2
+```
+
 
 
 # ¿Cuáles son los tres verbos de API?
 
 # ¿Es MongoDB una base de datos SQL o NoSQL?
+MongoDB es una base de datos NoSQL. El término “NoSQL” significa “no solo SQL”. 
+Para entender los que significa explicaremos cuales son las diferencias entre estos dos tipos de bases de datos:
+
+
+![SQL Lucidchart](https://lucid.app/documents/view/ca6a62b7-06ad-4824-8bb9-9fc080138ae8)
+
 
 # ¿Qué es una API?
 
