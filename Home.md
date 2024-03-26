@@ -39,7 +39,7 @@ print (inv_one)
 Una clase en Python es una estructura de programación que permite definir un conjunto de métodos y atributos que describen un objeto o entidad. 
 Las clases son un concepto fundamental en la programación orientada a objetos, que se utilizan para modelar entidades del mundo real o abstracto en un programa.
 
-La programación orientada a objetos (POO) o en sus siglas inglesas OOP es una manera de programar (paradigma) que permite llevar al código mecanismos usados con entidades de la vida real.
+La programación orientada a objetos (POO) o en sus siglas inglesas OOP es una manera de programar que permite llevar al código mecanismos usados con entidades de la vida real.
 
 Sus beneficios son los siguientes:
 
@@ -120,7 +120,8 @@ Método HTTP se refiere a la acción que se debe realizar en una solicitud HTTP,
 Los métodos HTTP más comunes utilizados en las API son:
 
 GET: utilizado para recuperar información del servidor. Esta solicitud no cambia nada en el servidor y se considera una operación "segura" ya que no modifica ningún dato en el servidor. Por ejemplo, al hacer una solicitud GET a una API de clima, puedes obtener datos sobre el pronóstico del tiempo.
-Supongamos que queremos tener un pronóstico del tiempo en Santa Cruz de Tenerife. Existen múltiples servicios online que ofrecen datos meteorológicos. En este caso vamos a usar https://open-meteo.com/. 
+Supongamos que queremos tener un pronóstico del tiempo en Santa Cruz de Tenerife. Existen múltiples servicios online que ofrecen datos meteorológicos. En este caso vamos a usar meteo.com
+
 La cuestión es que los datos que devuelve esta API son en formato JSON#. Así que aprovecharemos para convertirlos de forma apropiada:
 
 El formato JSON es ampliamente utilizado para el intercambio de datos entre aplicaciones. Hay ocasiones en las que la respuesta a una petición viene en dicho formato. Para facilitar su tratamiento requests nos proporciona un método que convierte el contenido JSON a un diccionario de Python.
@@ -204,6 +205,7 @@ En resumen, MongoDB es una base de datos NoSQL que ofrece modelos de datos flexi
 MongoDB es una base de datos NoSQL de código abierto. Como base de datos no relacional, puede procesar datos estructurados, semiestructurados y no estructurados. Utiliza un modelo de datos no relacional orientado a documentos y un lenguaje de consulta no estructurado.
 
 MongoDB es muy flexible y permite combinar y almacenar múltiples tipos de datos. También almacena y maneja mayores cantidades de datos que las bases de datos relacionales tradicionales. MongoDB usa un formato de almacenamiento de documentos llamado BSON, que es una forma binaria de JSON (JavaScript Object Notation o notación de objetos de JavaScript) que puede acomodar más tipos de datos.
+
 ¿Cómo funciona MongoDB?
 MongoDB almacena objetos de datos en colecciones y documentos en lugar de las tablas y filas que se utilizan en las bases de datos relacionales tradicionales. Las colecciones comprenden conjuntos de documentos, que son equivalentes a tablas en una base de datos relacional. Los documentos consisten en pares clave-valor, que son la unidad básica de datos en MongoDB.
 
@@ -213,11 +215,11 @@ La estructura de un documento se puede cambiar simplemente añadiendo campos nue
 
 # ¿Qué es una API?
 
-API es el acrónimo de Application Programming Interfaces (Interfaces de Programación de Aplicaciones). Las APIs se emplean para facilitar la integración entre sistemas diferentes. En términos simples, desempeñan un papel esencial al facilitar la interacción entre diversos componentes de software y aplicaciones. Además, las APIs deben adherirse a ciertos protocolos y estándares, que permiten a los desarrolladores acceder a funcionalidades específicas o datos provenientes de servicios, bibliotecas o sistemas externos. Estas cumplen un papel primordial en el desarrollo de software moderno, dando lugar a la creación de ecosistemas complejos e interconectados.
+API es el acrónimo de Application Programming Interfaces (Interfaz de Programación de Aplicaciones). Las APIs se emplean para facilitar la integración entre sistemas diferentes. En términos simples, desempeñan un papel esencial al facilitar la interacción entre diversos componentes de software y aplicaciones. Además, las APIs deben adherirse a ciertos protocolos y estándares, que permiten a los desarrolladores acceder a funcionalidades específicas o datos provenientes de servicios, bibliotecas o sistemas externos. Estas cumplen un papel primordial en el desarrollo de software moderno, dando lugar a la creación de ecosistemas complejos e interconectados.
 
 
-API significa “interfaz de programación de aplicaciones”. En el contexto de las API, la palabra aplicación se refiere a cualquier software con una función distinta. La interfaz puede considerarse como un contrato de servicio entre dos aplicaciones. Este contrato define cómo se comunican entre sí mediante solicitudes y respuestas. La documentación de su API contiene información sobre cómo los desarrolladores deben estructurar esas solicitudes y respuestas.
-Una API (siglas en inglés de Application Programming Interfaces, que en español significa interfaz de programación de aplicaciones) es un conjunto de definiciones y protocolos que permiten que diferentes aplicaciones se comuniquen entre sí y compartan información y funcionalidades
+En el contexto de las API, la palabra aplicación se refiere a cualquier software con una función distinta. La interfaz puede considerarse como un contrato de servicio entre dos aplicaciones. Este contrato define cómo se comunican entre sí mediante solicitudes y respuestas. La documentación de su API contiene información sobre cómo los desarrolladores deben estructurar esas solicitudes y respuestas.
+Una API es un conjunto de definiciones y protocolos que permiten que diferentes aplicaciones se comuniquen entre sí y compartan información y funcionalidades
 
 Una API es como un puente que facilita la transferencia de datos y funcionalidades entre dos aplicaciones. Aunque no son visibles para los usuarios finales, son circuitos internos que los desarrolladores utilizan para hacer funcionar herramientas y servicios.
 Funcionamiento: Se genera una petición de API desde la aplicación del cliente y se envía un pedido a la aplicación destino para procesarla. De forma genérica, este pedido tiene un tipo, un encabezado y un cuerpo. Una vez que el servidor API recibe el pedido, este la procesa y envía una respuesta a la aplicación del cliente según la información solicitada.: 
@@ -252,14 +254,21 @@ Su interfaz sencilla y auto explicativa, con sólidas capacidades de prueba y fu
 
 Cuales son los beneficios que aporta utilizar Postman:
 
-Aseguramiento de la calidad: las pruebas de API mantienen la confianza y la reputación al asegurar un desempeño confiable.
-Detección temprana de problemas: las pruebas tempranas de API (“shift left”) identifican y permiten resolver defectos en etapas tempranas.
-Conservación de recursos: las pruebas automatizadas de API ahorran tiempo e impulsan la innovación.
-Iteración rápida: las pruebas de API en pipeline CI/CD permiten liberaciones frecuentes sin errores.
-Organización eficiente de las pruebas: la interfaz de Postman permite crear colecciones reutilizables, lo que mejora la organización y el uso compartido de las pruebas.
-Integración continua sin problemas: Postman se integra a la perfección con las principales herramientas de integración continua, proporcionando visibilidad de las versiones generadas de API junto con las pruebas y el desarrollo. 
-Colaboración en tiempo real: las capacidades de control y colaboración de Postman promueven el intercambio de datos en tiempo real y el trabajo en equipo, reduciendo la duración del ciclo de desarrollo. 
-Diseño y simulación: las funcionalidades de diseño y simulación de Postman eliminan la necesidad de configuración inicial del servidor backend, acelerando el desarrollo de la API.
+**Aseguramiento de la calidad**: las pruebas de API mantienen la confianza y la reputación al asegurar un desempeño confiable.
+
+**Detección temprana de problemas:** las pruebas tempranas de API (“shift left”) identifican y permiten resolver defectos en etapas tempranas.
+
+**Conservación de recursos:** las pruebas automatizadas de API ahorran tiempo e impulsan la innovación.
+
+**Iteración rápida:** las pruebas de API en pipeline CI/CD permiten liberaciones frecuentes sin errores.
+
+**Organización eficiente de las pruebas:** la interfaz de Postman permite crear colecciones reutilizables, lo que mejora la organización y el uso compartido de las pruebas.
+
+**Integración continua sin problemas:** Postman se integra a la perfección con las principales herramientas de integración continua, proporcionando visibilidad de las versiones generadas de API junto con las pruebas y el desarrollo. 
+
+**Colaboración en tiempo real:** las capacidades de control y colaboración de Postman promueven el intercambio de datos en tiempo real y el trabajo en equipo, reduciendo la duración del ciclo de desarrollo. 
+
+**Diseño y simulación:** las funcionalidades de diseño y simulación de Postman eliminan la necesidad de configuración inicial del servidor backend, acelerando el desarrollo de la API.
 
 La razón por la que estas pruebas son importantes:
 Estas son importantes porque garantizan que la comunicación de los datos entre sistemas de software sea precisa. Además, esto ayuda a prevenir inconsistencias de datos o interpretaciones erróneas. Los desarrolladores de API están trabajando en nuevas funciones, mejoras, así como corrección de errores, en consecuencia, las APIs suelen sufrir cambios. Las pruebas de API no solo evalúan las nuevas funcionalidades, sino también aseguran que los nuevos cambios no estén afectando las existentes. Además, las pruebas exhaustivas ayudan a identificar posibles cuellos de botella de rendimiento y vulnerabilidades de seguridad que pueden impactar al sistema en general
@@ -268,7 +277,8 @@ Estas son importantes porque garantizan que la comunicación de los datos entre 
 
 
 
-Jerarquía
+Jerarquía:
+
 Al momento de ejecutar un API, Postman sigue una jerarquía que ayuda a organizar las ideas al igual que el contexto en el cual va a existir nuestro código. Empezando por los Pre-Script y terminando con la pestaña de Test. Iniciando a nivel de la Colección, luego las Carpetas, para terminar con los Request mismos.
 
 Esa secuencia de ejecución permite generalizar y modularizar nuestro código al igual que el alcance, que va a tener al momento de ser interpretado. Primero todo lo que se encuentra dentro una Colección, luego todo lo que está a nivel Carpeta(s), para finalmente llegar al Request. El mismo camino lo sigue cuando hay que procesar la Response. Cómo se puede observar en el siguiente gráfico.
