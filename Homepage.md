@@ -119,7 +119,13 @@ MongoDB es una base de datos NoSQL. El término “NoSQL” significa “no solo
 Para entender los que significa explicaremos cuales son las diferencias entre estos dos tipos de bases de datos:
 
 
-![SQL Lucidchart](https://lucid.app/documents/view/ca6a62b7-06ad-4824-8bb9-9fc080138ae8)
+![NoSQL - Color3](https://github.com/cristinaegus/M3-C6-Python-Assigment/assets/151626172/f4a47f8e-438b-461a-886e-39ea3e526b14)
+
+![](https://lucid.app/documents/embedded/ff24a137-8d02-46cd-9574-37dd4bbbd8fb)
+
+![SQL - Color2](https://github.com/cristinaegus/M3-C6-Python-Assigment/assets/151626172/4de55f38-c3ce-4297-8ae6-ace0a4bb01f9)
+
+En resumen, MongoDB es una base de datos NoSQL que ofrece modelos de datos flexibles, escalabilidad horizontal y consultas rápidas. A diferencia de las bases de datos SQL, MongoDB utiliza colecciones de documentos en lugar de tablas de filas para organizar y almacenar datos
 
 
 # ¿Qué es una API?
