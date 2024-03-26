@@ -122,7 +122,8 @@ Los métodos HTTP más comunes utilizados en las API son:
 GET: utilizado para recuperar información del servidor. Esta solicitud no cambia nada en el servidor y se considera una operación "segura" ya que no modifica ningún dato en el servidor. Por ejemplo, al hacer una solicitud GET a una API de clima, puedes obtener datos sobre el pronóstico del tiempo.
 Supongamos que queremos tener un pronóstico del tiempo en Santa Cruz de Tenerife. Existen múltiples servicios online que ofrecen datos meteorológicos. En este caso vamos a usar https://open-meteo.com/. 
 La cuestión es que los datos que devuelve esta API son en formato JSON#. Así que aprovecharemos para convertirlos de forma apropiada:
- El formato JSON es ampliamente utilizado para el intercambio de datos entre aplicaciones. Hay ocasiones en las que la respuesta a una petición viene en dicho formato. Para facilitar su tratamiento requests nos proporciona un método que convierte el contenido JSON a un diccionario de Python.
+
+El formato JSON es ampliamente utilizado para el intercambio de datos entre aplicaciones. Hay ocasiones en las que la respuesta a una petición viene en dicho formato. Para facilitar su tratamiento requests nos proporciona un método que convierte el contenido JSON a un diccionario de Python.
 
 
 
@@ -328,7 +329,7 @@ Resultado
 <h1>My Amazing Heading</h1>
 
 ```
-En este ejemplo hemos creado una “render-function”, utilitzamos menos código para el mismo resultado. La función html_render no tiene que saber qué tipo de clase esta tratando. No importa si es un< div> o un heading <h1> , pero cada uno de ellos tiene una “ render-function” eso es todo lo que importa.
+En este ejemplo hemos creado una “render-function”, utilitzamos menos código para el mismo resultado. La función html_render no tiene que saber qué tipo de clase esta tratando. No importa si es un< div> o un heading, pero cada uno de ellos tiene una “ render-function” eso es todo lo que importa.
 
 
 # ¿Qué es un método dunder?
@@ -358,6 +359,9 @@ Snapchat = Invoice('Snapchat', 200)
 print(Google.formatter())
 print(Snapchat.formatter())
 
+#resultado
+Google owes: $100
+SnapChat owes: $200
 
 ```
 
