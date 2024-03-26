@@ -113,6 +113,77 @@ Sally recuento grupal 2
 
 
 # ¿Cuáles son los tres verbos de API?
+Método HTTP se refiere a la acción que se debe realizar en una solicitud HTTP, como obtener información, enviar información, actualizar información o eliminar información.
+
+Los métodos HTTP más comunes utilizados en las API son:
+
+GET: utilizado para recuperar información del servidor. Esta solicitud no cambia nada en el servidor y se considera una operación "segura" ya que no modifica ningún dato en el servidor. Por ejemplo, al hacer una solicitud GET a una API de clima, puedes obtener datos sobre el pronóstico del tiempo.
+Supongamos que queremos tener un pronóstico del tiempo en Santa Cruz de Tenerife. Existen múltiples servicios online que ofrecen datos meteorológicos. En este caso vamos a usar https://open-meteo.com/. 
+La cuestión es que los datos que devuelve esta API son en formato JSON#. Así que aprovecharemos para convertirlos de forma apropiada:
+ El formato JSON es ampliamente utilizado para el intercambio de datos entre aplicaciones. Hay ocasiones en las que la respuesta a una petición viene en dicho formato. Para facilitar su tratamiento requests nos proporciona un método que convierte el contenido JSON a un diccionario de Python.
+
+
+
+
+
+```
+Import Requests
+sc_tfe = (28.4578025, -16.3563748)
+params = dict(latitude=sc_tfe[0], longitude=sc_tfe[1], hourly='temperature_2m')
+url = 'https://api.open-meteo.com/v1/forecast'
+
+response = requests.get(url, params=params)
+
+response.url
+'https://api.open-meteo.com/v1/forecast?latitude=28.4578025&longitude=-16.3563748&hourly=temperature_2m'
+
+data = response.json()
+
+type(data)
+dict
+
+data.keys()
+dict_keys(['utc_offset_seconds', 'elevation', 'latitude', 'hourly_units', 'longitude', 'generationtime_ms', 'hourly']
+```
+Ahora podríamos mostrar la predicción de temperaturas de una manera algo más visual. Según la documentación de la API sabemos que la respuesta contiene 168 medidas de temperatura correspondientes a todas las horas durante 7 días. Supongamos que sólo queremos mostrar la predicción de temperaturas hora a hora para el día de mañana:
+```
+temperatures = data['hourly']['temperature_2m']
+
+# Las temperaturas también incluyen el día de hoy
+for i, temp in enumerate(temperatures[24:48], start=1):
+    print(f'{temp:4.1f}', end=' ')
+    if i % 6 == 0:
+        print()
+resultado:
+12.0 11.9 11.9 11.8 11.8 11.7
+11.7 11.7 11.6 12.0 12.8 13.6
+13.9 14.0 14.1 13.9 13.7 13.3
+12.8 12.2 11.8 11.7 11.6 11.5
+```
+
+POST: utilizado para enviar información al servidor para que la procese. Esta solicitud puede crear o modificar datos en el servidor y no es considerada una operación "segura". Por ejemplo, al enviar datos de un formulario a una API para crear una nueva entrada en una base de datos.
+
+PUT: utilizado para actualizar información existente en el servidor. Esta solicitud puede crear nuevos datos si no existen y también puede modificar datos existentes. Es considerada una operación "no segura". Por ejemplo, si deseas modificar la información de un usuario en una base de datos, puedes hacer una solicitud PUT a la API correspondiente.
+
+Estos tres primeros son los más utilizados, pero también existen los siguientes:
+DELETE: utilizado para eliminar información del servidor. Esta solicitud es considerada una operación "no segura" ya que elimina información del servidor.
+También hay otros métodos HTTP menos comunes como HEAD, OPTIONS, CONNECT, TRACE y PATCH que se utilizan en casos específicos.
+
+
+Estos verbos son fundamentales para interactuar con APIs y acceder a datos o servicios en línea
+Tipos de peticiones:
+Con” requests” podemos realizar peticiones mediante cualquier método HTTP . Para ello, simplemente usamos el método correspondiente del paquete:
+
+```
+_Método HTTP_	_Llamada_
+GET		requests.get()
+POST		requests.post()
+PUT		requests.put()
+DELETE	        requests.delete()
+HEAD		requests.head()
+OPTIONS	        requests.options()
+
+```
 
 # ¿Es MongoDB una base de datos SQL o NoSQL?
 MongoDB es una base de datos NoSQL. El término “NoSQL” significa “no solo SQL”. 
