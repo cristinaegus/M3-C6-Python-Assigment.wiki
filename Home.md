@@ -380,7 +380,8 @@ SnapChat owes: $200
 # ¿Qué es un decorador de python?
 Un decorador en Python es una función que recibe otra función como parámetro, le añade cosas y retorna una función diferente. Son herramientas muy útiles. Nos permiten envolver una función dentro de otra y modificar el comportamiento de esta última sin modificarla permanentemente, sin alterar el código.
 
-Un decorador es una función que recibe como parámetro una función y devuelve otra función. Se podría ver como un caso particular de una [clausura](https://aprendepython.es/core/modularity/functions/#clausuras)
+Un decorador es una función que recibe como parámetro una función y devuelve otra función. Se podría ver como un caso particular de una clausura
+
 
 ![decorator-behaviour](https://github.com/cristinaegus/M3-C6-Python-Assigment/assets/151626172/654fc706-3142-4c5d-9315-b57f673da09b)
 
