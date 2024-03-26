@@ -1,6 +1,6 @@
-Welcome to the M3-C6-Python-Assigment wiki!
 
-## Full Stack Course :  M3-Checkpoint 6-Python-Assigment wiki!
+
+## Full Stack Course :  M3-Checkpoint 6-Python-Assignment wiki!
 
 
 # ¿Para qué usamos Clases en Python?
